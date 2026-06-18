@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# SPA fallback (single-page app, client-side step machine)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

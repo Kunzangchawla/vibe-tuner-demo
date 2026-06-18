@@ -1,0 +1,74 @@
+{
+  "_README": "PHOTOREAL TEMPLATE. This mirrors the live procedural manifest.json slot-for-slot, but every slot points at a real asset via `src`. Produce the files named below (see docs/VIBE-TUNER-photoreal-asset-pack.md), drop them in this folder, then rename this file to manifest.json to go live. Any slot whose `src` file is missing/removed falls back to the procedural generator automatically, so you can swap assets in one at a time. `kind`/`seed`/`hue` are kept as the fallback and are harmless when `src` is present.",
+  "world": "city-terrace",
+  "master": { "w": 2048, "h": 2560, "horizon": 0.58 },
+  "layers": {
+    "base": { "src": "base.webp", "parallax": 0.04 },
+    "sky": {
+      "parallax": 0.12,
+      "day": "sky_day.webp",
+      "golden": "sky_golden.webp",
+      "night": "sky_night.webp"
+    }
+  },
+  "grit": {
+    "decals": [
+      { "kind": "grime", "x": 0.16, "y": 0.42, "scale": 1.1, "blend": "multiply", "seed": 11, "src": "decals/grime_01.webp" },
+      { "kind": "grime", "x": 0.84, "y": 0.4, "scale": 1.0, "blend": "multiply", "seed": 23, "src": "decals/grime_02.webp" },
+      { "kind": "graffiti", "x": 0.2, "y": 0.6, "scale": 0.5, "blend": "normal", "seed": 7, "src": "decals/graffiti_01.webp" },
+      { "kind": "graffiti", "x": 0.78, "y": 0.62, "scale": 0.42, "blend": "normal", "seed": 31, "src": "decals/graffiti_02.webp" },
+      { "kind": "poster", "x": 0.1, "y": 0.56, "scale": 0.34, "blend": "normal", "seed": 4, "src": "decals/poster_01.webp" }
+    ]
+  },
+  "props_grit": [
+    { "kind": "bin", "x": 0.1, "y": 0.82, "scale": 0.85, "seed": 1, "src": "props_grit/bin_01.webp" },
+    { "kind": "crate", "x": 0.2, "y": 0.88, "scale": 0.9, "seed": 2, "src": "props_grit/crate_01.webp" },
+    { "kind": "crate", "x": 0.86, "y": 0.85, "scale": 0.8, "seed": 5, "src": "props_grit/crate_02.webp" },
+    { "kind": "stool", "x": 0.72, "y": 0.9, "scale": 0.85, "seed": 9, "src": "props_grit/stool_01.webp" }
+  ],
+  "props_luxe": [
+    { "kind": "planter", "x": 0.12, "y": 0.84, "scale": 1.0, "seed": 3, "src": "props_luxe/planter_01.webp" },
+    { "kind": "parasol", "x": 0.3, "y": 0.8, "scale": 1.25, "seed": 6, "src": "props_luxe/parasol_01.webp" },
+    { "kind": "table", "x": 0.7, "y": 0.9, "scale": 1.0, "seed": 8, "src": "props_luxe/table_01.webp" },
+    { "kind": "planter", "x": 0.88, "y": 0.86, "scale": 0.95, "seed": 12, "src": "props_luxe/planter_02.webp" },
+    { "kind": "heatlamp", "x": 0.82, "y": 0.78, "scale": 1.1, "seed": 14, "src": "props_luxe/heatlamp_01.webp" }
+  ],
+  "lights": [
+    { "kind": "window", "x": 0.13, "y": 0.3, "scale": 0.5, "seed": 1, "src": "lights/window_glow.webp" },
+    { "kind": "window", "x": 0.18, "y": 0.42, "scale": 0.5, "seed": 2, "src": "lights/window_glow.webp" },
+    { "kind": "window", "x": 0.12, "y": 0.5, "scale": 0.45, "seed": 3, "src": "lights/window_glow.webp" },
+    { "kind": "window", "x": 0.85, "y": 0.28, "scale": 0.5, "seed": 4, "src": "lights/window_glow.webp" },
+    { "kind": "window", "x": 0.88, "y": 0.4, "scale": 0.5, "seed": 5, "src": "lights/window_glow.webp" },
+    { "kind": "window", "x": 0.83, "y": 0.5, "scale": 0.45, "seed": 6, "src": "lights/window_glow.webp" },
+    { "kind": "neon", "x": 0.24, "y": 0.5, "scale": 1.0, "seed": 1, "hue": 320, "src": "lights/neon_sign.webp", "glow": "lights/neon_glow.webp" },
+    { "kind": "neon", "x": 0.76, "y": 0.52, "scale": 0.8, "seed": 2, "hue": 190, "src": "lights/neon_sign.webp", "glow": "lights/neon_glow.webp" },
+    { "kind": "lamp", "x": 0.5, "y": 0.5, "scale": 0.7, "seed": 1, "src": "lights/bulb_glow.webp" },
+    { "kind": "lamp", "x": 0.4, "y": 0.55, "scale": 0.55, "seed": 2, "src": "lights/bulb_glow.webp" },
+    { "kind": "lamp", "x": 0.6, "y": 0.55, "scale": 0.55, "seed": 3, "src": "lights/bulb_glow.webp" }
+  ],
+  "luminary": {
+    "sun": "lights/sun.webp",
+    "moon": "lights/moon.webp",
+    "arc": { "dayX": 0.7, "dayY": 0.1, "goldenX": 0.62, "goldenY": 0.32, "nightX": 0.3, "nightY": 0.12 }
+  },
+  "people": [
+    { "x": 0.5, "y": 0.64, "scale": 0.5, "type": "stand", "order": 0, "seed": 1, "src": "people/p01.webp" },
+    { "x": 0.36, "y": 0.66, "scale": 0.52, "type": "walk", "order": 6, "seed": 2, "src": "people/p02.webp" },
+    { "x": 0.64, "y": 0.67, "scale": 0.54, "type": "walk", "order": 3, "seed": 3, "src": "people/p03.webp" },
+    { "x": 0.24, "y": 0.7, "scale": 0.6, "type": "stand", "order": 9, "seed": 4, "src": "people/p04.webp" },
+    { "x": 0.78, "y": 0.71, "scale": 0.62, "type": "seated", "order": 5, "seed": 5, "src": "people/p05.webp" },
+    { "x": 0.46, "y": 0.72, "scale": 0.64, "type": "walk", "order": 1, "seed": 6, "src": "people/p06.webp" },
+    { "x": 0.58, "y": 0.74, "scale": 0.68, "type": "stand", "order": 11, "seed": 7, "src": "people/p07.webp" },
+    { "x": 0.16, "y": 0.76, "scale": 0.74, "type": "seated", "order": 7, "seed": 8, "src": "people/p08.webp" },
+    { "x": 0.7, "y": 0.78, "scale": 0.8, "type": "stand", "order": 4, "seed": 9, "src": "people/p09.webp" },
+    { "x": 0.32, "y": 0.8, "scale": 0.86, "type": "walk", "order": 2, "seed": 10, "src": "people/p10.webp" },
+    { "x": 0.86, "y": 0.82, "scale": 0.92, "type": "seated", "order": 13, "seed": 11, "src": "people/p11.webp" },
+    { "x": 0.5, "y": 0.84, "scale": 0.98, "type": "stand", "order": 8, "seed": 12, "src": "people/p12.webp" },
+    { "x": 0.2, "y": 0.87, "scale": 1.06, "type": "walk", "order": 10, "seed": 13, "src": "people/p13.webp" },
+    { "x": 0.66, "y": 0.88, "scale": 1.1, "type": "seated", "order": 14, "seed": 14, "src": "people/p14.webp" },
+    { "x": 0.4, "y": 0.91, "scale": 1.18, "type": "walk", "order": 12, "seed": 15, "src": "people/p15.webp" },
+    { "x": 0.82, "y": 0.93, "scale": 1.24, "type": "stand", "order": 16, "seed": 16, "src": "people/p16.webp" },
+    { "x": 0.12, "y": 0.95, "scale": 1.3, "type": "walk", "order": 15, "seed": 17, "src": "people/p17.webp" },
+    { "x": 0.6, "y": 0.97, "scale": 1.36, "type": "walk", "order": 17, "seed": 18, "src": "people/p18.webp" }
+  ]
+}
